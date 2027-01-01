@@ -1054,3 +1054,78 @@
 @media(prefers-reduced-motion:reduce){
   .hero-video-wrap .hero-video{transition:none}
 }
+
+
+/* Mobile viewport correction: compact contact actions and prevent header overflow */
+@media (max-width:680px){
+  .site-header,.site-header.is-scrolled{height:64px!important}
+  .site-header .nav-wrap{
+    width:calc(100% - 24px)!important;
+    height:64px!important;
+    gap:7px!important;
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    justify-content:space-between!important;
+  }
+  .site-header .brand{flex:0 0 auto!important;min-width:0}
+  .site-header .brand-logo{width:100px!important;max-width:100px!important;height:34px!important}
+  .site-header .menu-toggle{flex:0 0 36px!important;padding:7px!important;margin:0!important}
+  .site-header .nav-actions{
+    flex:0 1 auto!important;
+    min-width:0!important;
+    gap:6px!important;
+    display:flex!important;
+    overflow:visible!important;
+  }
+  .site-header .nav-call,
+  .site-header .nav-whatsapp{
+    min-width:0!important;
+    padding:8px 9px!important;
+    gap:5px!important;
+    font-size:10px!important;
+    line-height:1!important;
+    white-space:nowrap!important;
+  }
+  .site-header .nav-whatsapp .whatsapp-logo{width:17px!important;height:17px!important;flex-basis:17px!important}
+}
+@media (max-width:390px){
+  .site-header .brand-logo{width:86px!important;max-width:86px!important}
+  .site-header .nav-wrap{width:calc(100% - 18px)!important;gap:4px!important}
+  .site-header .menu-toggle{flex-basis:32px!important;padding:5px!important}
+  .site-header .nav-call{padding:8px 7px!important}
+  .site-header .nav-whatsapp{padding:8px!important;font-size:0!important}
+  .site-header .nav-whatsapp .whatsapp-logo{width:19px!important;height:19px!important;flex-basis:19px!important}
+}
+@media (max-width:430px){
+  .contact-actions{
+    width:100%!important;
+    max-width:100%!important;
+    display:flex!important;
+    flex-direction:column!important;
+    flex-wrap:nowrap!important;
+    align-items:stretch!important;
+    gap:12px!important;
+  }
+  .contact-actions .contact-action{
+    display:flex!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    height:64px!important;
+    min-height:64px!important;
+    max-height:64px!important;
+    flex:0 0 64px!important;
+    box-sizing:border-box!important;
+    padding:10px 15px!important;
+    border-radius:18px!important;
+    justify-content:flex-start!important;
+  }
+  .contact-actions .contact-action-icon,
+  .contact-actions .contact-wa-icon{
+    width:36px!important;height:36px!important;flex:0 0 36px!important;
+  }
+  .contact-actions .contact-action-copy{gap:3px!important}
+  .contact-actions .contact-action-copy small{font-size:8px!important}
+  .contact-actions .contact-action-copy strong{font-size:13px!important}
+  .contact-actions .contact-action-arrow{margin-left:auto!important}
+}
