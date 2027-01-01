@@ -277,3 +277,98 @@
  .hero-service-button{min-width:0;flex:1}
  .hero-whatsapp-button{min-width:0;flex:1}
 }
+
+/* Match the compact NetDestek hero proportions from the supplied reference */
+@media(min-width:681px){
+  .hero{min-height:515px}
+  .hero-grid.container{
+    display:flex;
+    align-items:flex-start;
+    width:min(600px,calc(100% - 40px));
+    min-height:515px;
+    margin-left:20.5%;
+    margin-right:0;
+    padding-top:36px;
+  }
+  .hero-content{
+    width:100%;
+    max-width:470px;
+    padding:0;
+    margin:0;
+  }
+}
+.hero h1{
+  max-width:470px;
+  font-size:clamp(36px,3.9vw,42px);
+  line-height:.98;
+  letter-spacing:-.045em;
+  margin:17px 0 16px;
+}
+.hero-content>p{
+  max-width:470px;
+  font-size:12px;
+  line-height:1.75;
+  margin:0;
+  color:#d0d8e4;
+}
+.hero-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-top:20px;
+}
+.hero-actions .button{
+  min-height:45px;
+  height:45px;
+  padding:0 19px;
+  border-radius:24px;
+  font-size:11px;
+  line-height:1;
+  font-weight:700;
+  gap:8px;
+  letter-spacing:0;
+  box-shadow:none;
+  transform:none;
+}
+.hero-service-button{
+  min-width:0;
+  width:auto;
+  justify-content:center!important;
+  background:#287ff0;
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 7px 18px rgba(40,127,240,.18);
+}
+.hero-service-button:before{display:none}
+.service-button-icon,.service-button-arrow{display:none!important}
+.hero-whatsapp-button{
+  min-width:0;
+  width:auto;
+  justify-content:center!important;
+  background:#28c76f;
+  border:1px solid rgba(255,255,255,.1);
+  box-shadow:0 7px 18px rgba(40,199,111,.16);
+}
+.whatsapp-logo{width:17px;height:17px;flex:0 0 17px}
+.whatsapp-arrow{display:none}
+.hero-actions .button:hover{transform:translateY(-1px);filter:brightness(1.04)}
+.hero-video-shade{
+  background:linear-gradient(90deg,rgba(3,10,22,.91) 0%,rgba(3,10,22,.72) 42%,rgba(3,10,22,.32) 100%),linear-gradient(0deg,rgba(3,10,22,.35),rgba(3,10,22,.18));
+}
+@media(max-width:680px){
+  .hero{min-height:610px}
+  .hero-grid.container{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    width:calc(100% - 38px);
+    min-height:610px;
+    margin:0 auto;
+    padding:0;
+  }
+  .hero-content{max-width:100%;padding:0}
+  .hero h1{font-size:clamp(34px,9vw,42px);margin:17px 0 16px}
+  .hero-content>p{font-size:12px}
+  .hero-actions{gap:9px;margin-top:22px}
+  .hero-actions .button{height:44px;min-height:44px;padding:0 15px;font-size:10px}
+  .hero-whatsapp-button{min-width:0}
+}
