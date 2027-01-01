@@ -45,3 +45,40 @@
 .video-tag{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:9px;padding:10px 13px;border:1px solid rgba(255,255,255,.2);border-radius:4px;background:rgba(5,18,38,.7);backdrop-filter:blur(8px);color:#fff;font-size:9px;font-weight:800;letter-spacing:.13em}
 .video-tag-dot{width:7px;height:7px;background:#ed333d;border-radius:50%;box-shadow:0 0 0 4px rgba(237,51,61,.18)}
 @media(max-width:680px){.hero-video-wrap{height:280px;width:100%;transform:none;margin:18px 0 0}.hero-video{object-fit:cover}.video-tag{left:12px;bottom:12px;font-size:8px}}
+
+/* NetDestek V4 Premium-inspired layout */
+:root{--brand-blue:#1689ed;--brand-red:#ed2935;--deep:#07172f}
+.page-progress{position:fixed;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#ed2935,#1689ed);z-index:1000}
+.site-header{position:sticky;top:0;transition:box-shadow .25s,background .25s}
+.site-header.is-scrolled{box-shadow:0 8px 28px rgba(5,20,40,.12);background:rgba(255,255,255,.97);backdrop-filter:blur(12px)}
+.site-header.is-scrolled .nav-wrap{height:74px}
+.why-section{padding:100px 0;background:#f5f7fa}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why-card{position:relative;min-height:270px;padding:34px 30px;background:#fff;border:1px solid #e6ebf1;box-shadow:0 8px 25px rgba(10,30,55,.035);transition:transform .3s,box-shadow .3s}
+.why-card:hover{transform:translateY(-7px);box-shadow:0 20px 45px rgba(10,30,55,.1)}
+.why-card-dark{background:#0b2444;border-color:#0b2444;color:#fff}
+.why-index{position:absolute;right:25px;top:25px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#9aa7b7}
+.why-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:8px;background:#fff0f1;color:#ed2935;font-size:27px;margin-bottom:28px}
+.why-card-dark .why-icon{background:rgba(255,255,255,.1)}
+.why-card h3{font-size:19px;color:#0b2444;margin:0 0 12px}
+.why-card-dark h3{color:#fff}
+.why-card p{font-size:13px;line-height:1.85;color:#748196;margin:0}
+.why-card-dark p{color:#b5c4d8}
+.process-section{padding:105px 0;background:#0b1d37;color:#fff;position:relative;overflow:hidden}
+.process-section:before{content:"V";position:absolute;right:5%;top:-170px;font-size:560px;font-weight:900;font-style:italic;color:rgba(255,255,255,.025);line-height:1}
+.process-grid{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}
+.process-heading h2{font-size:clamp(38px,4vw,53px);line-height:1.1;letter-spacing:-.05em;margin:20px 0}
+.process-heading h2 em{font-style:normal;color:#ff424b}
+.process-heading p{max-width:360px;color:#b4c2d5;font-size:13px;line-height:1.9;margin-bottom:28px}
+.process-list{border-top:1px solid rgba(255,255,255,.16)}
+.process-item{display:grid;grid-template-columns:48px 1fr 22px;gap:18px;align-items:start;padding:25px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.process-item>span{font-size:12px;color:#f04a53;font-weight:800;padding-top:3px}
+.process-item h3{font-size:17px;margin:0 0 8px;color:#fff}
+.process-item p{font-size:12px;line-height:1.8;color:#aebdd1;margin:0}
+.process-item>b{color:#f04a53;font-size:19px}
+.reveal-ready .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.reveal-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+.back-to-top{position:fixed;right:24px;bottom:88px;z-index:30;width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#0b2444;font-size:23px;font-weight:700;box-shadow:0 5px 22px rgba(5,20,40,.18);opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+@media(max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr)}.process-grid{gap:40px}}
+@media(max-width:680px){.why-section,.process-section{padding:70px 0}.why-grid{grid-template-columns:1fr;gap:12px}.why-card{min-height:0;padding:27px 24px}.process-grid{grid-template-columns:1fr;gap:35px}.process-heading h2{font-size:40px}.back-to-top{right:18px;bottom:78px;width:40px;height:40px}.site-header.is-scrolled .nav-wrap{height:66px}}
