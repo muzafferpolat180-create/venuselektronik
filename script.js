@@ -52,3 +52,57 @@ if("IntersectionObserver"in window){
   },{threshold:.12});
   revealTargets.forEach(el=>observer.observe(el));
 }
+
+// Smoothly rotate through the three uploaded homepage videos.
+(function initHeroVideoSequence(){
+  const videos=[...document.querySelectorAll(".hero-video-wrap .hero-video")];
+  if(videos.length<2)return;
+  const playlist=["assets/videovenus.mp4","assets/videovenus2.mp4","assets/videovenus3.mp4"];
+  const counter=document.querySelector("#heroVideoCount");
+  const progress=document.querySelector("#heroVideoProgress");
+  let currentIndex=0;
+  let currentVideo=videos[0];
+  let busy=false;
+
+  function showIndex(index){
+    if(counter)counter.textContent=String(index+1).padStart(2,"0")+" / 03";
+    if(progress)progress.style.width=((index+1)/3*100)+"%";
+  }
+
+  async function advance(){
+    if(busy)return;
+    busy=true;
+    const nextIndex=(currentIndex+1)%playlist.length;
+    const nextVideo=currentVideo===videos[0]?videos[1]:videos[0];
+    nextVideo.classList.remove("is-active");
+    nextVideo.src=playlist[nextIndex];
+    nextVideo.load();
+    try{
+      await nextVideo.play();
+      nextVideo.classList.add("is-active");
+      const oldVideo=currentVideo;
+      currentVideo=nextVideo;
+      currentIndex=nextIndex;
+      showIndex(currentIndex);
+      window.setTimeout(()=>{
+        oldVideo.pause();
+        oldVideo.removeAttribute("src");
+        oldVideo.load();
+        oldVideo.classList.remove("is-active");
+        busy=false;
+      },1300);
+    }catch(error){
+      nextVideo.removeAttribute("src");
+      nextVideo.load();
+      busy=false;
+      // Skip a video that the browser cannot decode and try the following one.
+      currentIndex=nextIndex;
+      currentVideo.dispatchEvent(new Event("ended"));
+    }
+  }
+
+  videos.forEach(video=>video.addEventListener("ended",advance));
+  currentVideo.muted=true;
+  currentVideo.play().catch(()=>{});
+  showIndex(0);
+})();

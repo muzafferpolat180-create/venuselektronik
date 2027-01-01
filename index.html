@@ -37,9 +37,10 @@
   <main>
     <section class="hero" id="anasayfa">
       <div class="hero-video-wrap">
-        <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-label="Venüs Elektronik teknik servis tanıtım videosu">
+        <video class="hero-video is-active" autoplay muted playsinline preload="auto" aria-label="Venüs Elektronik teknik servis tanıtım videosu">
           <source src="assets/videovenus.mp4" type="video/mp4">
         </video>
+        <video class="hero-video hero-video-next" muted playsinline preload="none" aria-hidden="true"></video>
         <div class="hero-video-shade"></div>
       </div>
       <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
@@ -54,7 +55,7 @@
           </div>
         </div>
       </div>
-      <div class="hero-bottom"><div class="container bottom-inner"><span>01 / 03</span><div class="bottom-track"><i></i></div><span>GÜVENİLİR TEKNİK DESTEK</span></div></div>
+      <div class="hero-bottom"><div class="container bottom-inner"><span id="heroVideoCount" aria-live="polite">01 / 03</span><div class="bottom-track"><i id="heroVideoProgress"></i></div><span>GÜVENİLİR TEKNİK DESTEK</span></div></div>
     </section>
 
     
