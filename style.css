@@ -832,3 +832,110 @@
   .contact-box{padding:21px 18px !important}
   .contact-box-logo{width:105px}
 }
+
+
+/* Final contact layout refinement: pill-shaped actions and proportionate info card */
+@media (min-width:761px){
+  .contact-grid{
+    grid-template-columns:minmax(0,1fr) 390px !important;
+    gap:52px !important;
+    align-items:center !important;
+  }
+}
+.contact-actions{
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  gap:12px !important;
+  max-width:450px !important;
+  margin-top:25px !important;
+}
+.contact-actions .contact-action{
+  flex:1 1 0 !important;
+  min-width:0 !important;
+  min-height:62px !important;
+  height:62px !important;
+  padding:9px 15px !important;
+  border-radius:999px !important;
+  gap:10px !important;
+  border:1px solid rgba(255,255,255,.22) !important;
+  box-shadow:0 7px 18px rgba(0,0,0,.14) !important;
+}
+.contact-actions .contact-action:hover{
+  transform:translateY(-2px) !important;
+  filter:brightness(1.06);
+  box-shadow:0 11px 23px rgba(0,0,0,.2) !important;
+}
+.contact-actions .contact-action-icon,
+.contact-actions .contact-wa-icon{
+  width:35px !important;
+  height:35px !important;
+  flex:0 0 35px !important;
+  border-radius:50% !important;
+  padding:8px !important;
+}
+.contact-actions .contact-action-copy{gap:3px !important}
+.contact-actions .contact-action-copy small{font-size:7px !important;letter-spacing:.1em !important}
+.contact-actions .contact-action-copy strong{font-size:12px !important;letter-spacing:-.01em}
+.contact-actions .contact-action-arrow{font-size:14px !important;margin-left:auto !important}
+.contact-box{
+  width:100% !important;
+  box-sizing:border-box !important;
+  padding:19px 24px 18px !important;
+  border-radius:20px !important;
+  box-shadow:0 16px 40px rgba(0,0,0,.14) !important;
+}
+.contact-box-top{min-height:29px !important;gap:10px !important}
+.contact-box-logo{
+  width:96px !important;
+  height:34px !important;
+  padding:2px 4px !important;
+  border-radius:7px !important;
+}
+.contact-box h3{
+  font-size:20px !important;
+  line-height:1.18 !important;
+  margin:12px 0 4px !important;
+}
+.contact-box-subtitle{
+  font-size:10px !important;
+  margin:0 0 8px !important;
+}
+.contact-box .info-row{
+  grid-template-columns:32px minmax(0,1fr) !important;
+  gap:10px !important;
+  padding:9px 0 !important;
+}
+.contact-box .info-icon{
+  width:30px !important;
+  height:30px !important;
+  border-radius:50% !important;
+}
+.contact-box .info-icon svg{width:16px !important;height:16px !important}
+.contact-box .info-row b{font-size:10px !important;margin-bottom:3px !important}
+.contact-box .info-row p,
+.contact-box .info-row p a{
+  font-size:10px !important;
+  line-height:1.5 !important;
+}
+.contact-box .contact-directions{
+  margin-top:9px !important;
+  padding:11px 15px !important;
+  border-radius:999px !important;
+  font-size:10px !important;
+}
+@media(max-width:900px) and (min-width:761px){
+  .contact-grid{grid-template-columns:minmax(0,1fr) 365px !important;gap:30px !important}
+  .contact-actions{gap:9px !important}
+  .contact-actions .contact-action{padding:8px 11px !important}
+}
+@media(max-width:760px){
+  .contact-grid{grid-template-columns:1fr !important;gap:26px !important}
+  .contact-actions{max-width:none !important;flex-wrap:wrap !important}
+  .contact-actions .contact-action{flex:1 1 205px !important}
+  .contact-box{max-width:100% !important}
+}
+@media(max-width:430px){
+  .contact-actions{flex-direction:column !important}
+  .contact-actions .contact-action{width:100% !important;min-width:100% !important}
+}
