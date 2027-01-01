@@ -184,3 +184,15 @@
 @keyframes venusBlueShine{0%,20%{left:-75%}65%,100%{left:135%}}
 @media(prefers-reduced-motion:reduce){.strip-icon,.strip-icon:after{animation:none!important}}
 @media(max-width:680px){.hero-grid.container{width:calc(100% - 38px)}.strip-grid{width:calc(100% - 38px)}.strip-grid>div:after{left:0;transform:none}.strip-grid>div:hover:after{width:55%}}
+
+/* Remove hero statistic tiles and make service-strip blue motion clearly visible */
+.hero-stats{display:none!important}
+.strip-grid>div{position:relative;overflow:hidden}
+.strip-grid>div:before{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:linear-gradient(90deg,transparent 0%,#287ff0 30%,#56b0ff 50%,#287ff0 70%,transparent 100%);background-size:220% 100%;animation:venusMovingBlueBar 2.2s linear infinite}
+.strip-grid>div:nth-child(2):before{animation-delay:.45s}
+.strip-grid>div:nth-child(3):before{animation-delay:.9s}
+.strip-grid>div:nth-child(4):before{animation-delay:1.35s}
+.strip-icon{animation:venusIconFloat 1.8s ease-in-out infinite!important}
+.strip-icon:after{animation:venusBlueShine 1.7s linear infinite!important}
+@keyframes venusMovingBlueBar{0%{background-position:100% 0}100%{background-position:-120% 0}}
+@media(prefers-reduced-motion:reduce){.strip-grid>div:before,.strip-icon,.strip-icon:after{animation:none!important}}
