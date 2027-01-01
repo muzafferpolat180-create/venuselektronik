@@ -429,3 +429,6 @@
 .service-card.service-card-photo:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(12,29,53,.09);border-color:#d5deea}
 @media(max-width:980px){.service-card-image{height:190px}}
 @media(max-width:560px){.service-card-image{height:210px}.service-card-body{padding:20px}}
+
+/* Remove numbered overlays from all service cards */
+.service-card-photo .card-number{display:none!important}
