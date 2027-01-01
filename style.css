@@ -577,3 +577,38 @@
 }
 .about-brand-logo{display:block;width:100%;height:auto;max-height:150px;object-fit:contain}
 @media(max-width:680px){.about-logo-plaque{width:88%;padding:15px}.about-brand-logo{max-height:120px}}
+
+
+/* Premium contact actions and business information panel */
+.contact-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.contact-action{min-height:76px;min-width:190px;padding:13px 15px;display:flex;align-items:center;gap:12px;border-radius:13px;color:#fff;border:1px solid rgba(255,255,255,.13);box-shadow:0 12px 30px rgba(0,0,0,.18);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
+.contact-action:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(0,0,0,.25);filter:brightness(1.06)}
+.contact-call{background:linear-gradient(135deg,#398ff4,#1769d0)}
+.contact-whatsapp{background:linear-gradient(135deg,#2bd47b,#12a95c)}
+.contact-action-icon,.contact-wa-icon{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:rgba(255,255,255,.16);display:grid;place-items:center;padding:9px}
+.contact-action-icon svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.contact-wa-icon{padding:8px;color:#fff}
+.contact-action-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.contact-action-copy small{font-size:8px;letter-spacing:.13em;font-weight:800;opacity:.78;white-space:nowrap}
+.contact-action-copy strong{font-size:13px;font-weight:750;white-space:nowrap}
+.contact-action-arrow{margin-left:auto;font-size:18px;opacity:.9}
+.contact-box{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff 0%,#f8faff 100%);padding:32px 31px 27px;border:1px solid rgba(255,255,255,.8);border-radius:18px;box-shadow:0 24px 65px rgba(0,0,0,.22),inset 0 1px 0 #fff}
+.contact-box:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#328cf0,#75b6ff 48%,#e93443)}
+.contact-box:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(47,126,209,.07);border-radius:50%;right:-125px;top:70px;pointer-events:none}
+.contact-box-top{display:flex;align-items:center;gap:12px;color:#718096;font-size:9px;font-weight:850;letter-spacing:.16em}
+.contact-box-mark{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#10213e;color:#fff;font-size:19px;font-weight:850;font-style:italic;box-shadow:0 5px 12px rgba(16,33,62,.18)}
+.contact-box-top i{display:inline-block;width:25px;height:2px;margin-left:7px;vertical-align:middle;background:#e73342;border-radius:2px}
+.contact-box h3{font-size:25px;line-height:1.2;letter-spacing:-.04em;margin:21px 0 8px;color:#10213e}
+.contact-box-subtitle{font-size:11px!important;line-height:1.65!important;color:#8793a5!important;margin:0 0 15px}
+.info-row{position:relative;z-index:1;display:grid;grid-template-columns:40px 1fr;gap:13px;align-items:start;padding:16px 0;border-top:1px solid #e8edf4}
+.info-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:#edf4fd;color:#327fd0}
+.info-icon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.info-row b{display:block;font-size:11px;font-weight:800;color:#172b49;margin:1px 0 5px}
+.info-row p,.info-row p a{font-size:12px;color:#6d7b90;line-height:1.7;margin:0}
+.info-row p a{color:#172b49;font-weight:750}
+.contact-directions{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;margin-top:13px;padding:15px 17px;border-radius:11px;background:linear-gradient(110deg,#e52e3b,#c91e2d);color:#fff;font-size:11px;font-weight:800;box-shadow:0 9px 20px rgba(210,35,48,.2);transition:transform .2s ease,box-shadow .2s ease}
+.contact-directions:hover{transform:translateY(-2px);box-shadow:0 13px 25px rgba(210,35,48,.28)}
+.contact-directions b{font-size:17px}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr 380px;gap:35px}}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr;gap:35px}.contact-box{max-width:100%}.contact-actions{gap:10px}.contact-action{flex:1;min-width:160px}}
+@media(max-width:430px){.contact-action{min-width:100%;min-height:66px}.contact-box{padding:25px 20px}.contact-box h3{font-size:22px}}
