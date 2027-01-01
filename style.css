@@ -498,3 +498,7 @@
 .site-footer .footer-column p{color:#aebbd0!important}
 .site-footer .footer-bottom{border-top:1px solid rgba(255,255,255,.12);color:#9eacc1!important}
 .site-footer .footer-heading-line{background:#287ff0!important}
+
+/* Header WhatsApp button: recognizable WhatsApp brand icon */
+.nav-whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.nav-whatsapp .whatsapp-logo{display:block;width:17px;height:17px;flex:0 0 17px;color:#fff}
