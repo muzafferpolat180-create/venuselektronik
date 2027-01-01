@@ -238,3 +238,16 @@
  .main-nav a:after,.main-nav a.active:after{bottom:0;width:100%!important;transform-origin:left center}
 }
 @media(prefers-reduced-motion:reduce){.main-nav a:after{transition:none!important}}
+
+/* Navigation hover and active state correction */
+.main-nav a,
+.main-nav a:visited,
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.main-nav a.active{color:#f4f7fc!important}
+.main-nav a:after,.main-nav a.active:after{
+  pointer-events:none;
+}
+.main-nav a:hover:after{opacity:.65;transform:scaleX(1)}
+.main-nav a.active:after{opacity:1;transform:scaleX(1)}
+.main-nav a.active:hover:after{opacity:1}
