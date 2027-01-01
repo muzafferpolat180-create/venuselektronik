@@ -529,3 +529,39 @@
 }
 .site-header .nav-whatsapp{color:#fff!important}
 .site-header .menu-toggle span{background:#fff!important}
+
+
+/* Premium service journey steps and dual contact actions */
+.process-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.process-actions .button{min-height:54px;padding:0 22px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;gap:13px;font-size:13px;font-weight:750;letter-spacing:-.01em;box-shadow:0 9px 24px rgba(0,0,0,.16);transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
+.process-actions .button:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.24)}
+.process-actions .button-primary{background:linear-gradient(135deg,#3188f5,#1769d2);border:1px solid rgba(255,255,255,.16)}
+.process-actions .button-primary span{font-size:19px;line-height:1}
+.process-actions .button-whatsapp{background:linear-gradient(135deg,#28d477,#16ae5d);border:1px solid rgba(255,255,255,.18)}
+.process-actions .button-whatsapp .whatsapp-logo{width:20px;height:20px;display:block;flex:0 0 20px;color:#fff}
+.process-actions .button-whatsapp span{font-size:16px;line-height:1}
+.process-list{border-top:0;display:grid;gap:13px}
+.process-item{
+ position:relative;isolation:isolate;overflow:hidden;
+ grid-template-columns:58px 1fr 26px;gap:20px;align-items:center;
+ padding:25px 24px;border:1px solid rgba(174,198,229,.17);
+ border-radius:12px;background:linear-gradient(125deg,rgba(255,255,255,.075),rgba(255,255,255,.025));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.045),0 8px 24px rgba(0,0,0,.08);
+ transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease;
+}
+.process-item:before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,#3b9bff,#ef4653);opacity:.9}
+.process-item:hover{transform:translateX(4px);border-color:rgba(75,158,255,.42);background:linear-gradient(125deg,rgba(255,255,255,.105),rgba(255,255,255,.04));box-shadow:0 14px 32px rgba(0,0,0,.15)}
+.process-item>span{
+ width:48px;height:48px;display:grid;place-items:center;padding:0;
+ border-radius:12px;background:linear-gradient(145deg,rgba(53,145,255,.2),rgba(53,145,255,.07));
+ border:1px solid rgba(91,169,255,.3);color:#8ec5ff;
+ font-size:14px;font-weight:800;letter-spacing:.04em;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.08)
+}
+.process-item:nth-child(2)>span{background:linear-gradient(145deg,rgba(237,66,82,.2),rgba(237,66,82,.07));border-color:rgba(237,96,108,.28);color:#ff9aa2}
+.process-item:nth-child(3)>span{background:linear-gradient(145deg,rgba(39,201,120,.2),rgba(39,201,120,.07));border-color:rgba(39,201,120,.28);color:#81e5b2}
+.process-item h3{font-size:17px;font-weight:750;letter-spacing:-.025em;margin:0 0 8px}
+.process-item p{font-size:12px;line-height:1.8;color:#b8c7dc;max-width:390px}
+.process-item>b{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:rgba(239,70,83,.12);color:#ff6670;font-size:16px;transition:transform .2s ease}
+.process-item:hover>b{transform:translate(2px,-2px)}
+@media(max-width:680px){.process-actions{gap:10px}.process-actions .button{min-height:50px;padding:0 17px;font-size:12px}.process-item{grid-template-columns:46px 1fr 22px;gap:13px;padding:20px 16px}.process-item>span{width:42px;height:42px;border-radius:10px}}
