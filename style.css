@@ -1129,3 +1129,48 @@
   .contact-actions .contact-action-copy strong{font-size:13px!important}
   .contact-actions .contact-action-arrow{margin-left:auto!important}
 }
+
+
+/* Refined mobile hero actions: balanced, compact and no wrapped labels */
+@media (max-width:680px){
+  .hero-actions{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    align-items:stretch!important;
+    gap:10px!important;
+    width:100%!important;
+    margin-top:24px!important;
+  }
+  .hero-actions .hero-service-button,
+  .hero-actions .hero-whatsapp-button{
+    box-sizing:border-box!important;
+    width:100%!important;
+    min-width:0!important;
+    min-height:50px!important;
+    height:50px!important;
+    padding:0 10px!important;
+    gap:6px!important;
+    border-radius:14px!important;
+    font-size:10.5px!important;
+    line-height:1.1!important;
+    font-weight:750!important;
+    white-space:nowrap!important;
+    flex:none!important;
+    box-shadow:0 7px 18px rgba(0,0,0,.16)!important;
+  }
+  .hero-actions .hero-service-button .service-button-icon{
+    display:none!important;
+  }
+  .hero-actions .hero-service-button .service-button-arrow,
+  .hero-actions .hero-whatsapp-button .whatsapp-arrow{
+    display:none!important;
+  }
+  .hero-actions .hero-whatsapp-button .whatsapp-logo{
+    width:17px!important;height:17px!important;flex:0 0 17px!important;
+  }
+}
+@media (max-width:360px){
+  .hero-actions{gap:7px!important}
+  .hero-actions .hero-service-button,
+  .hero-actions .hero-whatsapp-button{font-size:9.5px!important;padding:0 7px!important}
+}
