@@ -729,3 +729,23 @@
     border-radius:12px !important;
   }
 }
+
+
+/* Map should stay edge-to-edge; keep only vertical separation from the contact card */
+.contact-section > .map-wrap{
+  width:100% !important;
+  max-width:none !important;
+  height:235px !important;
+  margin:42px 0 0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:0 18px 42px rgba(0,0,0,.18) !important;
+}
+@media(max-width:680px){
+  .contact-section > .map-wrap{
+    width:100% !important;
+    height:205px !important;
+    margin:30px 0 0 !important;
+    border-radius:0 !important;
+  }
+}
