@@ -372,3 +372,11 @@
   .hero-actions .button{height:44px;min-height:44px;padding:0 15px;font-size:10px}
   .hero-whatsapp-button{min-width:0}
 }
+
+/* Final hero text position adjustment: further right and slightly lower */
+@media(min-width:681px){
+  .hero-grid.container{
+    margin-left:26%;
+    padding-top:52px;
+  }
+}
