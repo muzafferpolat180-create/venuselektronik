@@ -101,7 +101,8 @@ if("IntersectionObserver"in window){
     }
   }
 
-  videos.forEach(video=>video.addEventListener("ended",advance));
+  // Change video every five seconds, regardless of source duration.
+  window.setInterval(advance,5000);
   currentVideo.muted=true;
   currentVideo.play().catch(()=>{});
   showIndex(0);
