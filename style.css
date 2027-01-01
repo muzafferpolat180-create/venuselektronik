@@ -380,3 +380,13 @@
     padding-top:52px;
   }
 }
+
+/* Reduce the homepage video/hero height so the next section appears sooner */
+@media(min-width:681px){
+  .hero{min-height:460px}
+  .hero-grid{min-height:460px}
+}
+@media(max-width:680px){
+  .hero{min-height:520px}
+  .hero-grid{min-height:520px}
+}
