@@ -9,6 +9,8 @@ if(menuButton&&navigation){
   navigation.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
     navigation.classList.remove("open");
     menuButton.setAttribute("aria-expanded","false");
+    navigation.querySelectorAll("a").forEach(item=>item.classList.remove("active"));
+    link.classList.add("active");
   }));
 }
 const yearElement=document.querySelector("#year");
@@ -25,6 +27,16 @@ function updateScrollUI(){
 }
 window.addEventListener("scroll",updateScrollUI,{passive:true});
 updateScrollUI();
+const navLinks=[...document.querySelectorAll(".main-nav a[href^='#']")];
+const navSections=navLinks.map(link=>document.querySelector(link.getAttribute("href"))).filter(Boolean);
+if("IntersectionObserver"in window&&navSections.length){
+  const navObserver=new IntersectionObserver(entries=>{
+    const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+    if(!visible)return;
+    navLinks.forEach(link=>link.classList.toggle("active",link.getAttribute("href")==="#"+visible.target.id));
+  },{rootMargin:"-25% 0px -55% 0px",threshold:[0,.15,.35,.6]});
+  navSections.forEach(section=>navObserver.observe(section));
+}
 const revealTargets=document.querySelectorAll(".service-card,.why-card,.process-item,.about-copy,.about-visual,.contact-box");
 if("IntersectionObserver"in window){
   document.body.classList.add("reveal-ready");
