@@ -1,24 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250">
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102e58"/><stop offset="1" stop-color="#06152c"/></linearGradient>
- <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9c7d8"/></linearGradient>
- <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#58d9ff"/><stop offset="1" stop-color="#0875df"/></linearGradient>
-</defs>
-<rect x="2" y="2" width="756" height="246" rx="22" fill="url(#bg)"/>
-<g fill="none" stroke="url(#blue)" stroke-width="8" stroke-linejoin="round">
- <path d="M34 50h140v120H34z"/><path d="M72 170v18m-25 0h78"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 533">
+<rect width="1600" height="533" fill="#fff"/>
+<path d="M520 190 C760 70 1080 28 1320 42 C1450 50 1480 105 1435 190 C1470 110 1375 80 1260 83 C1010 87 745 128 520 190Z" fill="#e50914"/>
+<path d="M130 315 C90 360 118 430 220 465 C350 510 580 485 760 450 C560 505 310 520 185 465 C90 425 92 360 130 315Z" fill="#8a8d91"/>
+<path d="M190 174 L270 174 L320 330 L430 155 L520 155 L375 375 Q350 408 310 386 L250 355Z" fill="#10284f"/>
+<path d="M428 156 L520 156 L440 245 L310 355 L350 290Z" fill="#e50914"/>
+<g fill="#10284f" font-family="Arial,Helvetica,sans-serif" font-style="italic" font-weight="900" letter-spacing="-8">
+<text x="445" y="355" font-size="220">ENÜS</text>
 </g>
-<path d="M180 40Q390 -8 650 35" fill="none" stroke="#ff8b18" stroke-width="8" stroke-linecap="round"/>
-<g transform="translate(632 18)" fill="none" stroke="#ff941c" stroke-width="7" stroke-linecap="round">
- <path d="M15 44q26 -23 52 0"/><path d="M4 27q37 -34 74 0"/><path d="M-7 10q48 -44 96 0"/>
-</g>
-<g transform="translate(654 70) rotate(28)">
- <path d="M0 0a42 42 0 1 0 82 0a42 42 0 1 0 -82 0" fill="#dce6f1" stroke="#fff" stroke-width="4"/>
- <path d="M9 0a33 33 0 1 0 64 0a33 33 0 1 0 -64 0" fill="#173b69"/>
- <path d="M40 40v35m-14 0h28" stroke="#dce6f1" stroke-width="5" stroke-linecap="round"/>
-</g>
-<text x="205" y="140" font-family="Arial,sans-serif" font-size="91" font-weight="800" letter-spacing="-3" fill="url(#silver)">VENÜS</text>
-<path d="M206 153h450" stroke="#1689ed" stroke-width="3"/>
-<text x="238" y="204" font-family="Arial,sans-serif" font-size="39" font-weight="700" letter-spacing="11" fill="#fff">ELEKTRONİK</text>
-<path d="M205 218h440" stroke="#f28a19" stroke-width="3"/>
+<circle cx="1017" cy="152" r="25" fill="#10284f"/><circle cx="1090" cy="152" r="25" fill="#10284f"/>
+<path d="M264 415h138" stroke="#e50914" stroke-width="12"/><path d="M1318 415h120" stroke="#e50914" stroke-width="12"/>
+<text x="430" y="447" font-family="Arial,Helvetica,sans-serif" font-style="italic" font-weight="800" font-size="78" letter-spacing="20" fill="#303234">ELEKTRONİK</text>
 </svg>
