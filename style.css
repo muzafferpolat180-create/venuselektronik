@@ -939,3 +939,87 @@
   .contact-actions{flex-direction:column !important}
   .contact-actions .contact-action{width:100% !important;min-width:100% !important}
 }
+
+
+/* Premium footer contact details with crisp, colorful icon badges */
+.site-footer .footer-contact{
+  gap:15px !important;
+}
+.site-footer .footer-contact>a,
+.site-footer .footer-contact>p{
+  display:flex !important;
+  align-items:center !important;
+  gap:12px !important;
+  line-height:1.65 !important;
+  margin:0 !important;
+  color:#d2deee !important;
+  font-size:12px !important;
+  transition:color .2s ease,transform .2s ease;
+}
+.site-footer .footer-contact>a:hover{
+  color:#fff !important;
+  transform:translateX(3px);
+}
+.site-footer .footer-contact .footer-icon{
+  display:grid !important;
+  place-items:center !important;
+  flex:0 0 34px !important;
+  width:34px !important;
+  height:34px !important;
+  border-radius:11px !important;
+  margin:0 !important;
+  line-height:1 !important;
+  font-size:0 !important;
+  background:rgba(49,139,236,.13) !important;
+  color:#55aaff !important;
+  border:1px solid rgba(91,166,255,.18);
+}
+.site-footer .footer-contact .footer-icon svg{
+  width:17px;height:17px;display:block;
+  fill:none;stroke:currentColor;stroke-width:1.8;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+.site-footer .footer-contact .footer-icon-phone{
+  background:rgba(48,139,240,.15) !important;
+  color:#58a9ff !important;
+  border-color:rgba(88,169,255,.22);
+}
+.site-footer .footer-contact .footer-icon-location{
+  background:rgba(236,56,75,.13) !important;
+  color:#ff6878 !important;
+  border-color:rgba(255,104,120,.2);
+}
+.site-footer .footer-contact .footer-icon-hours{
+  background:rgba(245,174,62,.13) !important;
+  color:#ffc15d !important;
+  border-color:rgba(255,193,93,.2);
+}
+.site-footer .footer-contact .footer-whatsapp-link{
+  color:#72e5a6 !important;
+  font-weight:700 !important;
+}
+.site-footer .footer-contact .footer-whatsapp-link .whatsapp-logo{
+  display:block !important;
+  flex:0 0 34px !important;
+  width:34px !important;
+  height:34px !important;
+  padding:8px !important;
+  border-radius:11px !important;
+  color:#36d982 !important;
+  background:rgba(54,217,130,.13) !important;
+  border:1px solid rgba(54,217,130,.22);
+}
+.site-footer .footer-contact .footer-contact-text{
+  display:block;
+  min-width:0;
+  flex:1;
+}
+.site-footer .footer-contact h3{
+  margin-bottom:2px !important;
+}
+@media(max-width:680px){
+  .site-footer .footer-contact>a,
+  .site-footer .footer-contact>p{align-items:flex-start !important}
+  .site-footer .footer-contact .footer-icon,
+  .site-footer .footer-contact .footer-whatsapp-link .whatsapp-logo{flex-basis:32px !important;width:32px !important;height:32px !important}
+}
