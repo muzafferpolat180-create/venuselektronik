@@ -107,3 +107,20 @@ if("IntersectionObserver"in window){
   currentVideo.play().catch(()=>{});
   showIndex(0);
 })();
+
+
+/* Keep one-page navigation clean: scroll to sections without showing #anchors in the URL. */
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+  link.addEventListener("click",event=>{
+    const hash=link.getAttribute("href");
+    if(!hash)return;
+    event.preventDefault();
+    const target=hash==="#"?document.documentElement:document.querySelector(hash);
+    if(!target)return;
+    target.scrollIntoView({behavior:"smooth",block:"start"});
+    if(history.replaceState){
+      history.replaceState(null,"",location.pathname+location.search);
+    }
+    if(link.closest(".main-nav"))setActiveNav(hash);
+  });
+});
