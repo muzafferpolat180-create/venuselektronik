@@ -22,6 +22,7 @@ const header=document.querySelector(".site-header");
 const progress=document.querySelector("#pageProgress");
 const backToTop=document.querySelector("#backToTop");
 const navTargets=navLinks.map(link=>({link,target:document.querySelector(link.getAttribute("href"))})).filter(item=>item.target);
+let scrollTicking=false;
 function updateScrollUI(){
   const y=window.scrollY||0;
   const max=Math.max(1,document.documentElement.scrollHeight-window.innerHeight);
@@ -34,7 +35,7 @@ function updateScrollUI(){
   }
   if(current)setActiveNav(current.link.getAttribute("href"));
 }
-window.addEventListener("scroll",updateScrollUI,{passive:true});
+window.addEventListener("scroll",()=>{if(!scrollTicking){window.requestAnimationFrame(()=>{updateScrollUI();scrollTicking=false;});scrollTicking=true;}},{passive:true});
 window.addEventListener("resize",updateScrollUI);
 window.addEventListener("hashchange",()=>{
   if(location.hash)setActiveNav(location.hash);
