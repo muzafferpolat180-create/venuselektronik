@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 533">
-<rect width="1600" height="533" fill="#fff"/>
-<path d="M520 190 C760 70 1080 28 1320 42 C1450 50 1480 105 1435 190 C1470 110 1375 80 1260 83 C1010 87 745 128 520 190Z" fill="#e50914"/>
-<path d="M130 315 C90 360 118 430 220 465 C350 510 580 485 760 450 C560 505 310 520 185 465 C90 425 92 360 130 315Z" fill="#8a8d91"/>
-<path d="M190 174 L270 174 L320 330 L430 155 L520 155 L375 375 Q350 408 310 386 L250 355Z" fill="#10284f"/>
-<path d="M428 156 L520 156 L440 245 L310 355 L350 290Z" fill="#e50914"/>
-<g fill="#10284f" font-family="Arial,Helvetica,sans-serif" font-style="italic" font-weight="900" letter-spacing="-8">
-<text x="445" y="355" font-size="220">ENÜS</text>
-</g>
-<circle cx="1017" cy="152" r="25" fill="#10284f"/><circle cx="1090" cy="152" r="25" fill="#10284f"/>
-<path d="M264 415h138" stroke="#e50914" stroke-width="12"/><path d="M1318 415h120" stroke="#e50914" stroke-width="12"/>
-<text x="430" y="447" font-family="Arial,Helvetica,sans-serif" font-style="italic" font-weight="800" font-size="78" letter-spacing="20" fill="#303234">ELEKTRONİK</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title">
+<title id="title">Venüs Elektronik</title>
+<defs>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ef111b"/><stop offset="1" stop-color="#b9000b"/></linearGradient>
+ <linearGradient id="gray" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aeb1b5"/><stop offset="1" stop-color="#4b4e52"/></linearGradient>
+</defs>
+<path d="M300 145 C515 40 880 5 1090 75 C1140 93 1155 135 1115 190 C1130 105 1035 82 930 77 C700 64 490 91 300 145Z" fill="url(#red)"/>
+<path d="M190 235 C105 290 115 340 220 365 C370 405 575 372 720 335 C545 382 325 390 190 345 C100 315 105 270 190 235Z" fill="url(#gray)"/>
+<path d="M150 110 L220 110 L270 250 L345 145 L410 145 L285 305 C250 347 198 335 181 293Z" fill="#071d43"/>
+<path d="M327 102 L405 102 L315 230Z" fill="url(#red)"/>
+<text x="355" y="270" font-family="Arial,Helvetica,sans-serif" font-size="220" font-style="italic" font-weight="900" letter-spacing="-12" fill="#071d43">ENÜS</text>
+<text x="350" y="350" font-family="Arial,Helvetica,sans-serif" font-size="66" font-style="italic" font-weight="700" letter-spacing="22" fill="#424448">ELEKTRONİK</text>
 </svg>
