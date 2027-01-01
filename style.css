@@ -502,3 +502,30 @@
 /* Header WhatsApp button: recognizable WhatsApp brand icon */
 .nav-whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .nav-whatsapp .whatsapp-logo{display:block;width:17px;height:17px;flex:0 0 17px;color:#fff}
+
+
+/* Sticky navigation contrast fix: keep the header dark while scrolling */
+.site-header,
+.site-header.is-scrolled{
+  position:sticky!important;
+  top:0!important;
+  z-index:1001!important;
+  background:#101b32!important;
+  border-bottom:1px solid rgba(255,255,255,.09)!important;
+  box-shadow:0 8px 28px rgba(3,12,27,.18)!important;
+  backdrop-filter:blur(14px);
+}
+.site-header .main-nav,
+.site-header .main-nav a,
+.site-header .main-nav a:visited,
+.site-header .main-nav a:hover,
+.site-header .main-nav a:focus-visible,
+.site-header .main-nav a.active{color:#f4f7fc!important}
+.site-header .main-nav a.active:after{background:#3d9cff!important}
+.site-header .nav-call{
+  color:#fff!important;
+  border-color:rgba(255,255,255,.28)!important;
+  background:transparent!important;
+}
+.site-header .nav-whatsapp{color:#fff!important}
+.site-header .menu-toggle span{background:#fff!important}
