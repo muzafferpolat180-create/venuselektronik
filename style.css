@@ -1253,3 +1253,43 @@
   .hero-actions .hero-service-button:before{right:calc(50% - 69px)}
   .hero-actions .hero-whatsapp-button>span:not(.whatsapp-arrow){font-size:9px!important}
 }
+
+
+/* Final mobile hero CTA cleanup: remove decorative bubble and upgrade typography */
+@media (max-width:680px){
+  .hero-actions .hero-service-button,
+  .hero-actions .hero-whatsapp-button{
+    font-family:"Manrope","DM Sans",sans-serif!important;
+    font-size:11.5px!important;
+    font-weight:800!important;
+    letter-spacing:-.035em!important;
+    text-rendering:optimizeLegibility;
+    -webkit-font-smoothing:antialiased;
+  }
+  .hero-actions .hero-service-button{
+    justify-content:center!important;
+    gap:0!important;
+    padding:0 8px!important;
+  }
+  .hero-actions .hero-service-button>span{
+    font-family:"Manrope","DM Sans",sans-serif!important;
+    font-size:11.5px!important;
+    font-weight:800!important;
+    letter-spacing:-.035em!important;
+  }
+  .hero-actions .hero-service-button:before,
+  .hero-actions .hero-service-button:after{
+    content:none!important;
+    display:none!important;
+  }
+  .hero-actions .hero-service-button>.service-button-icon,
+  .hero-actions .hero-service-button>.service-button-arrow{
+    display:none!important;
+  }
+  .hero-actions .hero-whatsapp-button>span:not(.whatsapp-arrow){
+    font-family:"Manrope","DM Sans",sans-serif!important;
+    font-size:10.5px!important;
+    font-weight:800!important;
+    letter-spacing:-.035em!important;
+  }
+}
